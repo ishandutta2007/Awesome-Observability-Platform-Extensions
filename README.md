@@ -54,7 +54,7 @@ The **observability platform extensions market** is estimated at **$8.2B (2026)*
 
 ## Open-Source GitHub Projects ⭐
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | [![Backstage](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers) **Backstage** | [![Stars](https://img.shields.io/github/stars/backstage/backstage?style=flat-square&color=white)](https://github.com/backstage/backstage/stargazers) | Open-source developer portal framework (Apache 2.0) with a plugin architecture—the main repository holds numerous plugins, while most community plugins live in a separate repo. Plugin Marketplace for discovering open-source plugins. Auth backend modules for Atlassian, Auth0, AWS ALB, Bitbucket, Cloudflare Access, GitLab, Google, Microsoft, OAuth2, OIDC, Okta, OneLogin, OpenShift, Pinniped, and VMware Cloud. Catalog backend modules for AWS, Azure, GCP, GitHub, GitLab, LDAP, MSGraph, OpenAPI, PuppetDB, and more. **Best for**: platform teams wanting a modular, extensible developer portal with a large open-source plugin ecosystem. |
 | [![Grafana](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) **Grafana** | [![Stars](https://img.shields.io/github/stars/grafana/grafana?style=flat-square&color=white)](https://github.com/grafana/grafana/stargazers) | Open-source visualization platform with a plugin catalog—data sources, panels, and apps. Plugin catalog allows browsing and managing plugins from within Grafana; server admins and org admins can install/uninstall/update plugins depending on role. 300+ plugins contributed by Grafana Labs, ISV partners, and the community. Marketplace addition: commercial plugins now available alongside free ones—developers who prefer to publish at no cost are unaffected. **Best for**: teams wanting to extend Grafana with data sources, panels, or apps—free or commercial. |
@@ -71,7 +71,7 @@ The **observability platform extensions market** is estimated at **$8.2B (2026)*
 | [![Vector](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers) **Vector** | [![Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=flat-square&color=white)](https://github.com/vectordotdev/vector/stargazers) | High-performance observability data pipeline. 50+ sources, transforms, sinks. Rust-based, 10x throughput vs Logstash. **Best for**: high-throughput log/metric routing and transformation. |
 | [![Fluent Bit](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers) **Fluent Bit** | [![Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=flat-square&color=white)](https://github.com/fluent/fluent-bit/stargazers) | Lightweight log processor and forwarder (CNCF Graduated). 100+ plugins, <1MB memory, arm64/x64. **Best for**: edge/IoT/Kubernetes log collection at minimal resource cost. |
 
-*Sorted by GitHub Stars (descending)* ⭐
+*Sorted by GitHub_Stars (descending)* ⭐
 
 ---
 
